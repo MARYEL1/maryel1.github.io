@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["NZND4L6BS5.com.martin.Boxie"],
+        "components": [{ "/": "/Boxie/qr/" }, { "/": "/Boxie/box/" }]
+      }
+    ]
+  }
+}
